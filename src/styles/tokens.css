@@ -1,0 +1,24 @@
+:root {
+    /* Brand Colors */
+    --color-primary: #0B2545;
+    /* Dark Navy */
+    --color-accent: #F05023;
+    /* Strong Orange/Red from decent.png */
+    --color-accent-subtle: #FFB400;
+    /* Gold/yellow for accents */
+
+    /* Strictly Defined Background Colors */
+    --bg-navy: #0B2545;
+    --bg-white: #FFFFFF;
+    --bg-light-grey: #F5F7FA;
+
+    /* Typography */
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Legacy Design Variables for safety */
+    --color-text: #4B5563;
+    --color-muted: #6B7280;
+    --orange: #F6511D;
+    --gap-standard: 32px;
+}

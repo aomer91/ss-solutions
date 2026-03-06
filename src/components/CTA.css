@@ -1,0 +1,58 @@
+.cta-block {
+    padding: 96px 0;
+    background-color: var(--bg-navy);
+    background-image: repeating-linear-gradient(45deg,
+            rgba(255, 255, 255, 0.02) 0px,
+            rgba(255, 255, 255, 0.02) 2px,
+            transparent 2px,
+            transparent 8px);
+    color: white;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 4px solid var(--color-accent);
+}
+
+.cta-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 64px;
+    position: relative;
+    z-index: 1;
+}
+
+.cta-eyebrow {
+    display: block;
+    color: var(--color-accent);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.cta-h2 {
+    color: white;
+    font-size: clamp(32px, 3vw, 44px);
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.cta-p {
+    font-size: 18px;
+    color: white;
+    max-width: 600px;
+}
+
+.btn-large {
+    padding: 16px 36px;
+    font-size: 16px;
+}
+
+@media (max-width: 1024px) {
+    .cta-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+}

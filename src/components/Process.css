@@ -1,0 +1,103 @@
+.process-header {
+    text-align: left;
+    margin-bottom: 64px;
+}
+
+.process-timeline {
+    position: relative;
+    padding-top: 12px;
+}
+
+.timeline-trail {
+    position: absolute;
+    top: 36px;
+    /* perfectly center aligned vertically with the 48px box */
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: rgba(11, 37, 69, 0.20);
+    z-index: 0;
+}
+
+.timeline-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* Ensure equal column widths */
+    gap: 64px;
+    position: relative;
+    z-index: 1;
+}
+
+.timeline-node {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.node-marker {
+    width: 48px;
+    height: 48px;
+    background-color: var(--color-primary);
+    /* Navy square */
+    border-radius: 4px;
+    /* Square with slight rounding */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    /* White text */
+    margin-bottom: 32px;
+    box-shadow: 0 0 0 16px white;
+    /* Generous cutout around line */
+}
+
+.node-marker span {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.node-title {
+    font-size: 20px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.node-desc {
+    color: var(--color-text, #4B5563);
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .process-timeline {
+        padding-left: 12px;
+    }
+
+    .timeline-trail {
+        top: 24px;
+        left: 36px;
+        width: 2px;
+        height: calc(100% - 48px);
+    }
+
+    .timeline-steps {
+        grid-template-columns: 1fr;
+        gap: 64px;
+    }
+
+    .timeline-node {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 32px;
+    }
+
+    .node-marker {
+        margin-bottom: 0;
+        flex-shrink: 0;
+        box-shadow: 0 16px 0 0 white, 0 -16px 0 0 white;
+    }
+
+    .node-content {
+        padding-top: 8px;
+    }
+}

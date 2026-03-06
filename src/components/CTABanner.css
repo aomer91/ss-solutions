@@ -1,0 +1,72 @@
+.cta-section {
+    padding: var(--section-pad) 0;
+    background: var(--bg-page);
+}
+
+.cta-box {
+    background: var(--orange);
+    border-radius: var(--radius-xl);
+    padding: 4rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(237, 115, 40, 0.2);
+}
+
+/* Subtle background pattern/glow */
+.cta-box::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.cta-box h2 {
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    margin-bottom: 0.75rem;
+}
+
+.cta-box p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.cta-actions {
+    position: relative;
+    z-index: 2;
+    flex-shrink: 0;
+}
+
+.cta-actions .btn {
+    padding: 16px 40px;
+    font-size: 1.05rem;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 768px) {
+    .cta-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem 2rem;
+    }
+
+    .cta-actions .btn {
+        width: 100%;
+    }
+}

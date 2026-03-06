@@ -1,0 +1,78 @@
+.whyus-header {
+    text-align: left;
+    margin-bottom: 48px;
+}
+
+.whyus-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 32px;
+}
+
+.whyus-card {
+    grid-column: span 4;
+    background: var(--bg-light-grey);
+    border-radius: 12px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.whyus-featured {
+    grid-column: span 4;
+    background: var(--bg-navy);
+    color: white;
+    border-radius: 12px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.whyus-stat {
+    font-size: 48px;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.whyus-desc {
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.whyus-featured-title {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: white;
+    font-weight: 700;
+}
+
+.whyus-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.whyus-bullets li {
+    margin-bottom: 12px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.whyus-bullets .check {
+    color: var(--color-accent);
+    font-weight: 800;
+}
+
+@media (max-width: 900px) {
+
+    .whyus-card,
+    .whyus-featured {
+        grid-column: span 12;
+    }
+}
