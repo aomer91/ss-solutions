@@ -1,8 +1,9 @@
 import React from 'react';
 import './WhyUs.css';
-import highSpeedImg from '../assets/success-stories/project1.png';
-import urbanImg from '../assets/success-stories/project2.png';
-import stadiumImg from '../assets/success-stories/project3.png';
+import siteDeploymentImg from '../assets/whyus/site-deployment.jpg';
+import liveSiteVisibilityImg from '../assets/whyus/live-site-visibility.jpg';
+import trainingAcademyImg from '../assets/whyus/training-academy.jpg';
+import complianceTestingImg from '../assets/whyus/compliance-testing.jpg';
 
 export default function WhyUs() {
     return (
@@ -22,8 +23,8 @@ export default function WhyUs() {
 
                 <div className="whyus-grid">
                     <div className="whyus-card card-project-one">
-                        <div className="whyus-image-container placeholder-one">
-                            <div className="whyus-image-placeholder"></div>
+                        <div className="whyus-image-container">
+                            <img src={siteDeploymentImg} alt="Temporary traffic management setup on a city street" />
                         </div>
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">Intel-Driven Deployment</h3>
@@ -33,30 +34,19 @@ export default function WhyUs() {
                     </div>
 
                     <div className="whyus-card card-project-two">
-                        <div className="whyus-image-container placeholder-two">
-                            <div className="whyus-image-placeholder"></div>
+                        <div className="whyus-image-container">
+                            <img src={liveSiteVisibilityImg} alt="Traffic management operatives working on a live site" />
                         </div>
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">Live-Site Visibility</h3>
-                            <p className="whyus-desc">Experience absolute transparency with our bespoke proprietary software. Our clients can monitor site status and operative performance in real-time, 24/7.</p>
-                            <button className="whyus-btn">See story</button>
-                        </div>
-                    </div>
-
-                    <div className="whyus-card card-project-three">
-                        <div className="whyus-image-container placeholder-three">
-                            <div className="whyus-image-placeholder"></div>
-                        </div>
-                        <div className="whyus-content">
-                            <h3 className="whyus-card-title">Elite Operational Command</h3>
-                            <p className="whyus-desc">Our operatives are not just workers; they are managers. Highly trained to take command, keep you informed, and ensure the site is managed to the highest standard.</p>
+                            <p className="whyus-desc">Active site oversight, visible communication, and dependable on-the-ground presence keep contractors informed and operations moving safely in real time.</p>
                             <button className="whyus-btn">See story</button>
                         </div>
                     </div>
 
                     <div className="whyus-card card-project-four">
-                        <div className="whyus-image-container placeholder-four">
-                            <div className="whyus-image-placeholder"></div>
+                        <div className="whyus-image-container">
+                            <img src={trainingAcademyImg} alt="Training room prepared for professional learning" />
                         </div>
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">The SS Solutions Academy</h3>
@@ -66,8 +56,8 @@ export default function WhyUs() {
                     </div>
 
                     <div className="whyus-card card-project-five">
-                        <div className="whyus-image-container placeholder-five">
-                            <div className="whyus-image-placeholder"></div>
+                        <div className="whyus-image-container">
+                            <img src={complianceTestingImg} alt="Laboratory handling test samples for compliance screening" />
                         </div>
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">Gold-Standard Compliance</h3>

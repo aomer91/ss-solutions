@@ -9,11 +9,10 @@
 
 .services-intro {
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+    grid-template-columns: minmax(0, 1.16fr) minmax(300px, 0.84fr);
     gap: var(--space-6);
     align-items: center;
-    margin-bottom: 160px;
-    /* 20 * 8 */
+    margin-bottom: var(--space-10);
 }
 
 .services-copy .eyebrow {
@@ -21,7 +20,7 @@
 }
 
 .services-title {
-    max-width: 12ch;
+    max-width: 13ch;
     margin-bottom: var(--space-2);
     font-size: clamp(38px, 5vw, 66px);
     line-height: 0.95;
@@ -38,11 +37,12 @@
 
 .services-visual {
     position: relative;
-    min-height: 520px;
+    min-height: 460px;
     display: flex;
     align-items: center;
     justify-content: center;
     padding-top: var(--space-6);
+    transform: translateX(-24px);
 }
 
 .services-circle {
@@ -54,7 +54,7 @@
 }
 
 .services-circle-large {
-    width: min(100%, 360px);
+    width: min(100%, 332px);
     aspect-ratio: 1;
     overflow: hidden;
     background: transparent;
@@ -80,8 +80,8 @@
 }
 
 .services-circle-small {
-    width: 122px;
-    height: 122px;
+    width: 112px;
+    height: 112px;
     background: #f05023;
     color: #ffffff;
     font-family: var(--font-heading);
@@ -93,14 +93,13 @@
 }
 
 .services-circle-top {
-    top: 16px;
-    /* 2 * 8 */
-    right: 16px;
+    top: 40px;
+    right: 46px;
 }
 
 .services-circle-bottom {
-    bottom: 16px;
-    left: 16px;
+    bottom: 40px;
+    left: 46px;
 }
 
 .services-circle-outline {
@@ -110,13 +109,14 @@
 }
 
 .services-circle-outline-one {
-    width: 420px;
-    height: 420px;
+    width: 392px;
+    height: 392px;
 }
 
 .services-circle-outline-two {
-    width: 500px;
-    height: 500px;
+    width: 420px;
+    height: 420px;
+    opacity: 0.7;
 }
 
 .services-products {
@@ -163,13 +163,15 @@
     flex-direction: column;
     min-height: 440px;
     border-radius: 32px;
-    overflow: visible;
+    overflow: hidden;
     background: #1a1a1a;
-    transition: transform 0.4s cubic-bezier(0.2, 0, 0.2, 1);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    transition: transform 0.35s cubic-bezier(0.2, 0, 0.2, 1), box-shadow 0.35s ease;
 }
 
 .service-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-4px);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 16px 32px rgba(0, 0, 0, 0.12);
 }
 
 .service-card-image {
@@ -182,11 +184,13 @@
     background-image: var(--bg-image);
     background-size: cover;
     background-position: center;
-    transition: transform 0.8s cubic-bezier(0.2, 0, 0.2, 1);
+    filter: saturate(0.82) contrast(0.92);
+    transition: transform 0.6s cubic-bezier(0.2, 0, 0.2, 1), filter 0.35s ease;
 }
 
 .service-card:hover .service-card-image {
-    transform: scale(1.08);
+    transform: scale(1.03);
+    filter: saturate(0.88) contrast(0.95);
 }
 
 /* Premium Dark Overlay */
@@ -196,9 +200,9 @@
     inset: 0;
     border-radius: inherit;
     background: linear-gradient(to bottom,
-            rgba(0, 0, 0, 0.2) 0%,
-            rgba(0, 0, 0, 0.6) 50%,
-            rgba(0, 0, 0, 0.9) 100%);
+            rgba(8, 8, 8, 0.36) 0%,
+            rgba(10, 10, 10, 0.68) 48%,
+            rgba(12, 12, 12, 0.92) 100%);
     z-index: 1;
 }
 
@@ -212,42 +216,41 @@
 }
 
 .service-orb {
-    position: absolute;
-    top: 0;
-    left: 0;
-    transform: translate(-50%, -50%);
-    width: 54px;
-    height: 54px;
+    position: static;
+    width: 46px;
+    height: 46px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     border-radius: 50%;
     background: var(--color-accent);
     color: #ffffff;
-    box-shadow: 0 8px 20px rgba(240, 80, 35, 0.3);
+    margin-bottom: var(--space-3);
+    box-shadow: 0 8px 18px rgba(240, 80, 35, 0.22);
 }
 
 .service-title {
-    margin-bottom: var(--space-2);
+    margin-bottom: 12px;
     font-family: var(--font-heading);
-    font-size: var(--heading-subsection);
-    line-height: 1;
+    font-size: clamp(24px, 2.2vw, 30px);
+    line-height: 1.02;
     font-weight: 800;
     color: #ffffff;
+    max-width: 12ch;
 }
 
 .service-copy {
-    margin-bottom: 20px;
-    font-size: 15px;
-    line-height: 1.6;
-    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 18px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.76);
     max-width: 32ch;
 }
 
 .service-list {
     list-style: none;
     padding: 0;
-    margin: 0 0 var(--space-4);
+    margin: 0 0 28px;
     display: grid;
     gap: 8px;
 }
@@ -255,9 +258,9 @@
 .service-list li {
     position: relative;
     padding-left: 20px;
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.5;
-    color: rgba(255, 255, 255, 0.9);
+    color: rgba(255, 255, 255, 0.86);
 }
 
 .service-list li::before {
@@ -274,21 +277,23 @@
 /* Floating Circular Button */
 .service-card-btn {
     margin-top: auto;
-    width: 56px;
-    height: 56px;
+    width: 48px;
+    height: 48px;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    background: #ffffff;
-    color: #2b2729;
-    transition: transform 0.3s ease, background-color 0.3s ease;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    box-shadow: none;
 }
 
 .service-card-btn:hover {
-    transform: scale(1.1) rotate(-15deg);
+    transform: translateX(2px);
     background: var(--color-accent);
+    border-color: var(--color-accent);
     color: #ffffff;
 }
 
@@ -297,7 +302,7 @@
 }
 
 .service-card:hover .service-card-btn svg {
-    transform: translateX(2px);
+    transform: translateX(1px);
 }
 
 @media (max-width: 1100px) {
@@ -336,16 +341,17 @@
     .services-visual {
         min-height: 280px;
         margin-top: 0;
+        transform: none;
     }
 
     .services-circle-top {
-        top: 10px;
-        right: 10px;
+        top: 18px;
+        right: 18px;
     }
 
     .services-circle-bottom {
-        bottom: 10px;
-        left: 10px;
+        bottom: 18px;
+        left: 18px;
     }
 
     .services-circle-large {
@@ -391,12 +397,12 @@
     }
 
     .service-orb {
-        width: 48px;
-        height: 48px;
+        width: 42px;
+        height: 42px;
     }
 
     .service-title {
-        font-size: 24px;
+        font-size: 22px;
     }
 
     .service-card-content {

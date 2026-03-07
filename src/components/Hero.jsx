@@ -66,14 +66,15 @@ export default function Hero() {
 
             <div className="container hero-content">
                 <div className="hero-text-block">
+                    <span className="hero-kicker">Temporary Traffic Management</span>
                     <h1 className="hero-title">
-                        <span className="hero-title-accent">Traffic</span>
+                        <span className="hero-title-main">TTM</span>
                         <br />
-                        <span className="hero-title-main">Staffing</span>
+                        <span className="hero-title-accent">Labour Supply</span>
                     </h1>
                     <p className="hero-subtitle">
-                        Fully qualified Lantra and Streetworks operatives at your fingertips. Built on
-                        safety, reliability, and the operational pace required for live traffic management work.
+                        Supplying qualified operatives for temporary traffic management, live-site delivery,
+                        urgent cover, and nationwide deployment across the UK.
                     </p>
 
                     <div className="hero-ctas">
