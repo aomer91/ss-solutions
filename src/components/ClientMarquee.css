@@ -1,6 +1,6 @@
 .marquee-container {
-    padding: 1.1rem 0;
-    background: var(--bg-navy);
+    padding: var(--space-2) 0;
+    background: var(--color-accent);
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     overflow: hidden;
@@ -10,7 +10,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 0.7rem;
+    margin-bottom: var(--space-1);
 }
 
 .marquee-label {
@@ -18,11 +18,10 @@
     font-family: var(--font-heading);
     font-size: 0.76rem;
     font-weight: 700;
-    color: rgba(255, 255, 255, 0.82);
+    color: #ffffff;
     text-transform: uppercase;
     letter-spacing: 0.14em;
     white-space: nowrap;
-    opacity: 0.92;
 }
 
 .marquee-wrapper {
@@ -46,17 +45,17 @@
 
 .marquee-wrapper::before {
     left: 0;
-    background: linear-gradient(to right, var(--bg-navy), rgba(11, 37, 69, 0));
+    background: linear-gradient(to right, var(--color-accent), rgba(240, 80, 35, 0));
 }
 
 .marquee-wrapper::after {
     right: 0;
-    background: linear-gradient(to left, var(--bg-navy), rgba(11, 37, 69, 0));
+    background: linear-gradient(to left, var(--color-accent), rgba(240, 80, 35, 0));
 }
 
 .marquee-content {
     display: flex;
-    gap: 1.35rem;
+    gap: var(--space-3);
     animation: scroll 36s linear infinite;
     white-space: nowrap;
     align-items: center;
@@ -67,16 +66,16 @@
 }
 
 .client-item {
-    width: 196px;
+    width: 192px;
     height: 64px;
-    padding: 0.6rem 0.85rem;
+    padding: var(--space-1) var(--space-2);
     display: inline-flex;
     align-items: center;
     justify-content: center;
     border: 1px solid transparent;
     border-radius: 14px;
     background: transparent;
-    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    transition: transform 0.25s ease;
 }
 
 .client-item img {
@@ -85,9 +84,9 @@
     width: auto;
     height: auto;
     object-fit: contain;
-    filter: grayscale(1) brightness(1.18);
-    opacity: 0.92;
-    transition: filter 0.25s ease, opacity 0.25s ease;
+    filter: none;
+    opacity: 1;
+    transition: opacity 0.25s ease;
 }
 
 .client-name {
@@ -97,7 +96,7 @@
     font-weight: 700;
     line-height: 1.2;
     text-align: center;
-    color: rgba(255, 255, 255, 0.88);
+    color: #ffffff;
     white-space: normal;
 }
 
@@ -106,7 +105,6 @@
 }
 
 .client-item:hover img {
-    filter: grayscale(0) brightness(1);
     opacity: 1;
 }
 
@@ -126,11 +124,11 @@
 
 @media (max-width: 768px) {
     .marquee-container {
-        padding: 1.15rem 0;
+        padding: var(--space-2) 0;
     }
 
     .marquee-label-wrap {
-        margin-bottom: 0.65rem;
+        margin-bottom: var(--space-1);
     }
 
     .marquee-label {
@@ -139,14 +137,14 @@
     }
 
     .marquee-content {
-        gap: 0.9rem;
+        gap: var(--space-2);
         animation-duration: 24s;
     }
 
     .client-item {
-        width: 152px;
+        width: 160px;
         height: 52px;
-        padding: 0.45rem 0.55rem;
+        padding: var(--space-1);
         border-radius: 12px;
     }
 

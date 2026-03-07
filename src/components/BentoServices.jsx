@@ -1,7 +1,7 @@
 import React from 'react';
 import './BentoServices.css';
-import staffingImg from '../assets/staffing.jpg';
-import teamImg from '../assets/team.jpg';
+import staffingImg from '../assets/services/staffing.jpg';
+import teamImg from '../assets/services/team.jpg';
 
 /*
   CRO PURPOSE: The "Interest" phase of the funnel.

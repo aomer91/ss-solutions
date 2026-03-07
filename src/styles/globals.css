@@ -45,19 +45,19 @@ video {
 .container {
     width: 100%;
     max-width: 1120px;
-    padding: 0 24px;
+    padding: 0 var(--space-3);
     margin: 0 auto;
 }
 
 /* Base Component Classes */
 .section {
-    padding: 96px 0;
+    padding: var(--space-12) 0;
     position: relative;
 }
 
 @media (max-width: 768px) {
     .section {
-        padding: 80px 0;
+        padding: var(--space-10) 0;
     }
 }
 
@@ -69,14 +69,14 @@ video {
     color: var(--color-accent);
     /* Orange */
     text-transform: uppercase;
-    margin-bottom: 1rem;
+    margin-bottom: var(--space-2);
     opacity: 0.7;
 }
 
 .section-heading {
     font-size: clamp(32px, 3vw, 44px);
     line-height: 1.1;
-    margin-bottom: 1.25rem;
+    margin-bottom: var(--space-2);
     font-weight: 700;
     color: var(--color-primary);
 }
@@ -86,7 +86,7 @@ video {
     line-height: 1.6;
     opacity: 0.8;
     max-width: 600px;
-    margin-bottom: 3rem;
+    margin-bottom: var(--space-6);
     color: var(--color-primary);
 }
 
@@ -105,8 +105,8 @@ video {
 .btn-primary {
     background: var(--color-accent);
     color: white;
-    border-radius: 4px;
-    padding: 14px 32px;
+    border-radius: var(--space-1);
+    padding: var(--space-2) var(--space-4);
     font-size: 16px;
     font-weight: 600;
 }
@@ -120,8 +120,8 @@ video {
     background: transparent;
     color: white;
     border: 2px solid white;
-    border-radius: 4px;
-    padding: 12px 30px;
+    border-radius: var(--space-1);
+    padding: 12px var(--space-4);
     /* accounting for 2px border */
     font-size: 16px;
     font-weight: 600;

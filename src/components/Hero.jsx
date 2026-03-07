@@ -1,9 +1,54 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import './Hero.css';
-import heroVideo from '../assets/hero.mp4';
-import heroFallback from '../assets/hero-bg.jpg';
+import heroVideo from '../assets/hero/hero.mp4';
+import heroFallback from '../assets/hero/hero-bg.jpg';
 
 export default function Hero() {
+    const [stats, setStats] = useState({
+        operatives: 2,
+        contractors: 1,
+        years: 0
+    });
+
+    useEffect(() => {
+        const statConfig = {
+            operatives: { from: 2, to: 200 },
+            contractors: { from: 1, to: 30 },
+            years: { from: 0, to: 10 }
+        };
+
+        const duration = 1600;
+        const startTime = performance.now();
+        let frameId;
+
+        const tick = (now) => {
+            const progress = Math.min((now - startTime) / duration, 1);
+
+            setStats({
+                operatives: Math.round(
+                    statConfig.operatives.from +
+                    (statConfig.operatives.to - statConfig.operatives.from) * progress
+                ),
+                contractors: Math.round(
+                    statConfig.contractors.from +
+                    (statConfig.contractors.to - statConfig.contractors.from) * progress
+                ),
+                years: Math.round(
+                    statConfig.years.from +
+                    (statConfig.years.to - statConfig.years.from) * progress
+                )
+            });
+
+            if (progress < 1) {
+                frameId = requestAnimationFrame(tick);
+            }
+        };
+
+        frameId = requestAnimationFrame(tick);
+
+        return () => cancelAnimationFrame(frameId);
+    }, []);
+
     return (
         <section className="hero">
             <div className="hero-bg">
@@ -22,41 +67,40 @@ export default function Hero() {
             <div className="container hero-content">
                 <div className="hero-text-block">
                     <h1 className="hero-title">
-                        The Complete Ecosystem<br />
-                        for Traffic Management
+                        <span className="hero-title-accent">Traffic</span>
+                        <br />
+                        <span className="hero-title-main">Staffing</span>
                     </h1>
                     <p className="hero-subtitle">
-                        From deploying fully qualified operatives to industry-leading training and D&A compliance.
-                        We provide the foundation for safe, compliant, and efficient sites nationwide.
+                        Fully qualified Lantra and Streetworks operatives at your fingertips. Built on
+                        safety, reliability, and the operational pace required for live traffic management work.
                     </p>
 
                     <div className="hero-ctas">
-                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-primary">
+                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-primary hero-btn-primary">
                             Book Staff
                         </a>
-                        <a href="https://sssolutionsltd.co.uk/training/" className="btn btn-secondary">
-                            Explore Training
+                        <a href="https://sssolutionsltd.co.uk/training/" className="btn btn-secondary hero-btn-secondary">
+                            View Training
                         </a>
                     </div>
 
-                    <div className="hero-trust-row">
-                        <div className="trust-item">
-                            <svg width="14" height="11" viewBox="0 0 14 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M1 5L5 9L13 1" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                            </svg>
-                            <span>LANTRA QUALIFIED</span>
-                        </div>
-                        <div className="trust-item">
-                            <svg width="14" height="11" viewBox="0 0 14 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M1 5L5 9L13 1" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                            </svg>
-                            <span>STREETWORKS APPROVED</span>
-                        </div>
-                        <div className="trust-item">
-                            <svg width="14" height="11" viewBox="0 0 14 11" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M1 5L5 9L13 1" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                            </svg>
-                            <span>NATIONWIDE COVERAGE</span>
+                    <div className="hero-stats-shell">
+                        <div className="hero-stats-card">
+                            <div className="hero-stat">
+                                <strong>{stats.operatives}+</strong>
+                                <span>Operatives</span>
+                            </div>
+                            <div className="hero-stat-divider"></div>
+                            <div className="hero-stat">
+                                <strong>{stats.contractors}+</strong>
+                                <span>Contractors</span>
+                            </div>
+                            <div className="hero-stat-divider"></div>
+                            <div className="hero-stat">
+                                <strong>{stats.years}+</strong>
+                                <span>Years Exp</span>
+                            </div>
                         </div>
                     </div>
                 </div>

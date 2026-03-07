@@ -9,12 +9,25 @@
 
     /* Strictly Defined Background Colors */
     --bg-navy: #0B2545;
+    --bg-charcoal: #1B1B1B;
     --bg-white: #FFFFFF;
     --bg-light-grey: #F5F7FA;
 
     /* Typography */
     --font-heading: 'Montserrat', sans-serif;
     --font-body: 'Inter', sans-serif;
+
+    /* 8pt spacing system */
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-5: 40px;
+    --space-6: 48px;
+    --space-7: 56px;
+    --space-8: 64px;
+    --space-10: 80px;
+    --space-12: 96px;
 
     /* Legacy Design Variables for safety */
     --color-text: #4B5563;

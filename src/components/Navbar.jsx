@@ -1,6 +1,6 @@
 import React from 'react';
 import './Navbar.css';
-import logo from '../assets/logo.png';
+import logo from '../assets/brand/logo.png';
 
 export default function Navbar() {
   return (
@@ -11,14 +11,15 @@ export default function Navbar() {
         </a>
 
         <div className="navbar-links">
-          <a href="#services">Services</a>
-          <a href="#about">About</a>
-          <a href="#process">Process</a>
-          <a href="#contact">Contact</a>
-          <a href="https://sssolutionsltd.co.uk/book-staff/" className="navbar-cta">
-            Book Staff
-          </a>
+          <a href="https://sssolutionsltd.co.uk/book-staff/">Staffing</a>
+          <a href="https://sssolutionsltd.co.uk/training/">Training</a>
+          <a href="https://sssolutionsltd.co.uk/drug-alcohol-testing/">D&amp;A Testing</a>
+          <a href="https://sssolutionsltd.co.uk/register/">Register</a>
         </div>
+
+        <a href="https://sssolutionsltd.co.uk/book-staff/" className="navbar-cta">
+          Book Staff
+        </a>
 
         <button className="mobile-toggle" aria-label="Toggle menu">
           <span></span>
