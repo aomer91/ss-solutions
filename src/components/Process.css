@@ -1,31 +1,45 @@
+.process-section {
+    background: #ebebeb;
+}
+
 .process-header {
-    text-align: left;
-    margin-bottom: var(--space-10);
+    max-width: 760px;
+    margin-bottom: var(--space-8);
+}
+
+.process-header .section-heading {
+    margin-bottom: var(--space-2);
+    color: #2b2729;
+}
+
+.process-header .section-subtitle {
+    max-width: 56ch;
+    margin-bottom: 0;
+    color: #555553;
+    opacity: 1;
 }
 
 .process-timeline {
     position: relative;
-    padding-top: 12px;
+    padding-top: 8px;
 }
 
 .timeline-trail {
     position: absolute;
-    top: 36px;
-    /* perfectly center aligned vertically with the 48px box */
+    top: 34px;
     left: 0;
     width: 100%;
-    height: 2px;
-    background-color: rgba(11, 37, 69, 0.20);
+    height: 1px;
+    background: rgba(198, 196, 196, 0.9);
     z-index: 0;
 }
 
 .timeline-steps {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    /* Ensure equal column widths */
-    gap: 64px;
     position: relative;
     z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-4);
 }
 
 .timeline-node {
@@ -35,98 +49,97 @@
 }
 
 .node-marker {
-    width: 48px;
-    height: 48px;
-    background-color: var(--color-primary);
-    /* Navy square */
-    border-radius: 4px;
-    /* Square with slight rounding */
-    display: flex;
+    width: 56px;
+    height: 56px;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: white;
-    /* White text */
-    margin-bottom: 32px;
-    box-shadow: 0 0 0 16px white;
-    /* Generous cutout around line */
+    margin-bottom: var(--space-4);
+    border-radius: 999px;
+    background: #f8f8fb;
+    border: 1px solid rgba(240, 80, 35, 0.24);
+    box-shadow: 0 0 0 12px #ebebeb;
 }
 
 .node-marker span {
     font-family: var(--font-heading);
+    font-size: 15px;
     font-weight: 800;
-    font-size: 16px;
+    color: var(--color-accent);
 }
 
 .node-title {
-    font-size: var(--heading-card);
     margin-bottom: 12px;
+    font-family: var(--font-heading);
+    font-size: var(--heading-card);
     font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: #2b2729;
 }
 
 .node-desc {
-    color: var(--color-text, #4B5563);
-    line-height: 1.6;
+    margin: 0;
+    color: #555553;
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.68;
+    max-width: 28ch;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
     .process-timeline {
         padding-left: 12px;
     }
 
     .timeline-trail {
-        top: 24px;
-        left: 36px;
-        width: 2px;
-        height: calc(100% - 48px);
+        top: 0;
+        left: 28px;
+        width: 1px;
+        height: 100%;
     }
 
     .timeline-steps {
         grid-template-columns: 1fr;
-        gap: 64px;
+        gap: var(--space-6);
     }
 
     .timeline-node {
         flex-direction: row;
         align-items: flex-start;
-        gap: 32px;
+        gap: var(--space-4);
     }
 
     .node-marker {
         margin-bottom: 0;
         flex-shrink: 0;
-        box-shadow: 0 16px 0 0 white, 0 -16px 0 0 white;
-    }
-
-    .node-content {
-        padding-top: 8px;
-    }
-}
-
-@media (max-width: 600px) {
-    .process-header {
-        margin-bottom: 40px;
-    }
-
-    .timeline-steps {
-        gap: 40px;
-    }
-
-    .timeline-node {
-        gap: 20px;
-    }
-
-    .node-marker {
-        width: 40px;
-        height: 40px;
-        box-shadow: 0 12px 0 0 white, 0 -12px 0 0 white;
-    }
-
-    .node-title {
-        font-size: 18px;
-        margin-bottom: 8px;
+        box-shadow: 0 0 0 10px #ebebeb;
     }
 
     .node-desc {
-        font-size: 15px;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .process-header {
+        margin-bottom: var(--space-6);
+    }
+
+    .timeline-steps {
+        gap: var(--space-5);
+    }
+
+    .timeline-node {
+        gap: var(--space-3);
+    }
+
+    .node-marker {
+        width: 48px;
+        height: 48px;
+    }
+
+    .node-title {
+        font-size: 24px;
     }
 }

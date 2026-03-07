@@ -21,9 +21,9 @@ export default function Experts() {
                     </div>
 
                     <div className="experts-content">
-                        <h2 className="experts-title">EXPERTS IN MOBILITY</h2>
+                        <h2 className="experts-title">Dependable TTM Labour Supply</h2>
                         <p className="experts-subtitle">
-                            For more information about our products and services, please contact us.
+                            Qualified operatives, fast deployment, and nationwide support for temporary traffic management projects that need safe, site-ready teams.
                         </p>
                         <div className="experts-actions">
                             <a href="#contact" className="experts-btn-outline">Contact Us</a>

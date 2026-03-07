@@ -5,30 +5,34 @@ export default function Process() {
     const steps = [
         {
             id: '01',
-            title: 'Consultation & Scoping',
-            desc: 'We analyze your site requirements, traffic flow, and regulatory needs to engineer a robust staffing solution.'
+            title: 'Tell Us What You Need',
+            desc: 'Share your site, programme, shift pattern, and qualification requirements for planned works or urgent cover.'
         },
         {
             id: '02',
-            title: 'Vetting & Deployment',
-            desc: 'Our Lantra-qualified and strictly vetted operatives are briefed and deployed to your site precisely on schedule.'
+            title: 'We Match the Right Operatives',
+            desc: 'We identify qualified traffic management operatives suited to the live-site conditions, scope, and pace of your job.'
         },
         {
             id: '03',
-            title: 'Active Management',
-            desc: 'We provide 24/7 support and dynamic monitoring to ensure strict compliance and absolute site safety at all times.'
+            title: 'We Deploy Fast',
+            desc: 'Operatives are briefed, scheduled, and deployed quickly so your site stays moving with minimal disruption.'
+        },
+        {
+            id: '04',
+            title: 'We Keep You Covered',
+            desc: 'Ongoing communication, training support, and compliance standards help maintain safe, reliable site delivery.'
         }
     ];
 
     return (
-        <section id="process" className="section bg-white">
+        <section id="process" className="section process-section">
             <div className="container">
-
                 <div className="process-header">
-                    <span className="eyebrow">OPERATIONAL FLOW</span>
-                    <h2 className="section-heading">Engineered Process</h2>
+                    <span className="eyebrow">HOW IT WORKS</span>
+                    <h2 className="section-heading">From Request to Deployment</h2>
                     <p className="section-subtitle">
-                        Our streamlined methodology ensures absolute efficiency and uncompromised safety on every infrastructure project.
+                        A straightforward supply process built for live sites, urgent cover, and dependable temporary traffic management support.
                     </p>
                 </div>
 
@@ -36,8 +40,8 @@ export default function Process() {
                     <div className="timeline-trail"></div>
 
                     <div className="timeline-steps">
-                        {steps.map((step, index) => (
-                            <div key={index} className="timeline-node">
+                        {steps.map((step) => (
+                            <div key={step.id} className="timeline-node">
                                 <div className="node-marker">
                                     <span>{step.id}</span>
                                 </div>
@@ -49,7 +53,6 @@ export default function Process() {
                         ))}
                     </div>
                 </div>
-
             </div>
         </section>
     );

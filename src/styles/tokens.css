@@ -1,14 +1,14 @@
 :root {
     /* Brand Colors */
-    --color-primary: #0B2545;
-    /* Dark Navy */
+    --color-primary: #121212;
+    /* Dark Neutral (Rebranded from Navy) */
     --color-accent: #F05023;
     /* Strong Orange/Red from decent.png */
     --color-accent-subtle: #FFB400;
     /* Gold/yellow for accents */
 
     /* Strictly Defined Background Colors */
-    --bg-navy: #0B2545;
+    --bg-navy: #121212;
     --bg-charcoal: #1B1B1B;
     --bg-white: #FFFFFF;
     --bg-light-grey: #F5F7FA;

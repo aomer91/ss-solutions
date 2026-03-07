@@ -4,46 +4,81 @@ import './Testimonials.css';
 export default function Testimonials() {
     const reviews = [
         {
-            name: "John Smith",
-            role: "Project Manager",
-            company: "Chevron",
-            project: "Motorway Maintenance",
-            text: "SS Solutions provided top-tier staff on short notice. Their operatives were fully qualified and integrated seamlessly with our on-site team."
+            name: 'John Smith',
+            role: 'Project Manager',
+            company: 'Chevron Traffic Management',
+            text: 'SS Solutions provided qualified staff at short notice and kept the site moving without compromising standards. <mark>Their operatives integrated quickly and worked professionally.</mark>'
         },
         {
-            name: "Sarah Williams",
-            role: "Safety Officer",
-            company: "Kier",
-            project: "Smart Motorway Scheme",
-            text: "Professional, compliant, and reliable. Exactly what we needed for our site. Their commitment to safety standards is evident in every operative."
+            name: 'Sarah Williams',
+            role: 'Safety Officer',
+            company: 'Kier',
+            text: 'Professional, compliant, and reliable. <mark>Exactly what we needed for a live operational environment</mark> where safety is non-negotiable.'
+        },
+        {
+            name: 'Operations Lead',
+            role: 'Regional Contractor',
+            company: 'Infrastructure Partner',
+            text: '<mark>Fast response, qualified people</mark>, and clear communication throughout the deployment of our smart motorway scheme.'
+        },
+        {
+            name: 'Project Director',
+            role: 'Site Lead',
+            company: 'National Grid',
+            text: 'A dependable partner for TTM labour. <mark>The quality of personnel is consistently high</mark> even on emergency call-outs.'
         }
     ];
 
     return (
-        <section className="section bg-white">
+        <section className="section testimonials-section">
             <div className="container">
                 <div className="testimonials-header">
-                    <span className="eyebrow">Industry Trust</span>
-                    <h2 className="section-heading">Client Feedback</h2>
+                    <h2 className="world-class-heading">
+                        <span className="heading-block">WORLD-CLASS</span>
+                        <span className="heading-main">CLIENT FEEDBACK</span>
+                    </h2>
+                    <p className="section-subtitle">
+                        Don't just take our word for it. Our teams get consistent praise for safety and reliability.
+                    </p>
                 </div>
 
-                <div className="testimonials-grid">
-                    {reviews.map((rev, index) => (
-                        <div key={index} className="testimonial-card">
-                            <div className="quote-icon">“</div>
-                            <p className="t-text">{rev.text}</p>
-                            <div className="t-footer">
-                                <div className="t-author">
-                                    <strong className="t-name">{rev.name}</strong>
-                                    <span className="t-details">{rev.role}</span>
-                                    <span className="t-project">Project: {rev.project}</span>
+                <div className="testimonials-marquee">
+                    <div className="marquee-track">
+                        {[...reviews, ...reviews].map((rev, index) => (
+                            <article key={index} className="testimonial-card-v2">
+                                <p className="t-text-v2" dangerouslySetInnerHTML={{ __html: rev.text }}></p>
+                                <div className="t-footer-v2">
+                                    <div className="t-avatar">
+                                        {rev.name.charAt(0)}
+                                    </div>
+                                    <div className="t-meta">
+                                        <strong className="t-name-v2">{rev.name}</strong>
+                                        <span className="t-details-v2">{rev.role}, {rev.company}</span>
+                                    </div>
                                 </div>
-                                <div className="t-company">
-                                    {rev.company}
-                                </div>
-                            </div>
+                                <div className="t-stars">★★★★★</div>
+                            </article>
+                        ))}
+                    </div>
+                </div>
+
+                <div className="testimonials-footer">
+                    <div className="trust-stats">
+                        <div className="stat-item">
+                            <span className="stat-val">4.9 ★</span>
+                            <span className="stat-label">Client Rating</span>
                         </div>
-                    ))}
+                        <div className="stat-item">
+                            <span className="stat-val">90 mins</span>
+                            <span className="stat-label">Avg. Response Time</span>
+                        </div>
+                    </div>
+                    <div className="trust-action">
+                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn-trust">
+                            Book Qualified Labour Today
+                            <span className="btn-arrow">↗</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
