@@ -12,7 +12,7 @@ export default function CTA() {
                     <h2 className="cta-h2">Ready to book staff for your project?</h2>
                     <p className="cta-p">Connect with our operations team for qualified operatives and 24/7 nationwide support.</p>
                     <div className="cta-action">
-                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-white btn-large">Book Staff Today</a>
+                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-light btn-lg">Book Staff Today</a>
                     </div>
                 </div>
                 <div className="cta-visual">

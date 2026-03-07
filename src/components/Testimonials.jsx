@@ -73,12 +73,6 @@ export default function Testimonials() {
                             <span className="stat-label">Avg. Response Time</span>
                         </div>
                     </div>
-                    <div className="trust-action">
-                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn-trust">
-                            Book Qualified Labour Today
-                            <span className="btn-arrow">↗</span>
-                        </a>
-                    </div>
                 </div>
             </div>
         </section>

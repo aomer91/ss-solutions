@@ -29,7 +29,7 @@ export default function WhyUs() {
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">Intel-Driven Deployment</h3>
                             <p className="whyus-desc">We go beyond simple staffing. By deeply understanding your project's unique technical needs, we ensure the perfect individual is placed for maximum operational efficiency.</p>
-                            <button className="whyus-btn">See story</button>
+                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
                         </div>
                     </div>
 
@@ -40,7 +40,7 @@ export default function WhyUs() {
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">Live-Site Visibility</h3>
                             <p className="whyus-desc">Active site oversight, visible communication, and dependable on-the-ground presence keep contractors informed and operations moving safely in real time.</p>
-                            <button className="whyus-btn">See story</button>
+                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
                         </div>
                     </div>
 
@@ -51,7 +51,7 @@ export default function WhyUs() {
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">The SS Solutions Academy</h3>
                             <p className="whyus-desc">Rooted in deep industry knowledge, our internal academy provides sector-leading training that sets the benchmark for safety and professional excellence.</p>
-                            <button className="whyus-btn">See story</button>
+                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
                         </div>
                     </div>
 
@@ -62,7 +62,7 @@ export default function WhyUs() {
                         <div className="whyus-content">
                             <h3 className="whyus-card-title">Gold-Standard Compliance</h3>
                             <p className="whyus-desc">We maintain a world-class, zero-compromise approach to safety with rigorous, regular drug and alcohol testing schedules across our entire workforce.</p>
-                            <button className="whyus-btn">See story</button>
+                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
                         </div>
                     </div>
                 </div>

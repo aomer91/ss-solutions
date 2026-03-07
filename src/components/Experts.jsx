@@ -26,7 +26,7 @@ export default function Experts() {
                             Qualified operatives, fast deployment, and nationwide support for temporary traffic management projects that need safe, site-ready teams.
                         </p>
                         <div className="experts-actions">
-                            <a href="#contact" className="experts-btn-outline">Contact Us</a>
+                            <a href="#contact" className="btn btn-primary btn-lg experts-btn">Contact Us</a>
                         </div>
                     </div>
                 </div>
