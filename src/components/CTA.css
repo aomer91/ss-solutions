@@ -1,5 +1,5 @@
 .cta-block {
-    padding: 96px 0;
+    padding: var(--space-12) 0;
     background-color: var(--bg-navy);
     background-image: repeating-linear-gradient(45deg,
             rgba(255, 255, 255, 0.02) 0px,

@@ -4,7 +4,7 @@
     min-height: 100svh;
     display: flex;
     align-items: center;
-    padding: 112px 0 var(--space-7);
+    padding: 112px 0 var(--space-12);
     overflow: hidden;
     background-color: var(--bg-navy);
 }

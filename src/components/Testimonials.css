@@ -1,6 +1,6 @@
 .testimonials-header {
     text-align: left;
-    margin-bottom: 64px;
+    margin-bottom: var(--space-10);
 }
 
 .testimonials-grid {
