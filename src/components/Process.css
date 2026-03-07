@@ -58,7 +58,7 @@
 }
 
 .node-title {
-    font-size: 20px;
+    font-size: var(--heading-card);
     margin-bottom: 12px;
     font-weight: 700;
 }
@@ -99,5 +99,34 @@
 
     .node-content {
         padding-top: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .process-header {
+        margin-bottom: 40px;
+    }
+
+    .timeline-steps {
+        gap: 40px;
+    }
+
+    .timeline-node {
+        gap: 20px;
+    }
+
+    .node-marker {
+        width: 40px;
+        height: 40px;
+        box-shadow: 0 12px 0 0 white, 0 -12px 0 0 white;
+    }
+
+    .node-title {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+
+    .node-desc {
+        font-size: 15px;
     }
 }

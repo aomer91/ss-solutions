@@ -1,0 +1,36 @@
+import React from 'react';
+import './Experts.css';
+import expertsVideo from '../assets/videos/experts-bg.mp4';
+
+export default function Experts() {
+    return (
+        <section className="experts-wrapper section">
+            <div className="container">
+                <div className="experts-card">
+                    <div className="experts-background">
+                        <video
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
+                            className="experts-video"
+                        >
+                            <source src={expertsVideo} type="video/mp4" />
+                        </video>
+                        <div className="experts-overlay"></div>
+                    </div>
+
+                    <div className="experts-content">
+                        <h2 className="experts-title">EXPERTS IN MOBILITY</h2>
+                        <p className="experts-subtitle">
+                            For more information about our products and services, please contact us.
+                        </p>
+                        <div className="experts-actions">
+                            <a href="#contact" className="experts-btn-outline">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}

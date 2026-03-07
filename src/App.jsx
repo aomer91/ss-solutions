@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import ClientMarquee from './components/ClientMarquee';
 import Services from './components/Services';
 import WhyUs from './components/WhyUs';
+import Experts from './components/Experts';
 import Process from './components/Process';
 import Testimonials from './components/Testimonials';
 import CTA from './components/CTA';
@@ -37,6 +38,7 @@ function App() {
             <ClientMarquee />
             <Services />
             <WhyUs />
+            <Experts />
             <Process />
             <Testimonials />
             <CTA />

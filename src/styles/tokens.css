@@ -16,6 +16,9 @@
     /* Typography */
     --font-heading: 'Montserrat', sans-serif;
     --font-body: 'Inter', sans-serif;
+    --heading-section: clamp(32px, 3vw, 44px);
+    --heading-subsection: clamp(26px, 3vw, 40px);
+    --heading-card: clamp(24px, 2.5vw, 32px);
 
     /* 8pt spacing system */
     --space-1: 8px;
