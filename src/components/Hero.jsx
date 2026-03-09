@@ -66,41 +66,45 @@ export default function Hero() {
 
             <div className="container hero-content">
                 <div className="hero-text-block">
-                    <span className="hero-kicker">Temporary Traffic Management</span>
-                    <h1 className="hero-title">
-                        <span className="hero-title-main">TTM</span>
-                        <br />
-                        <span className="hero-title-accent">Labour Supply</span>
-                    </h1>
-                    <p className="hero-subtitle">
-                        Supplying qualified operatives for temporary traffic management, live-site delivery,
-                        urgent cover, and nationwide deployment across the UK.
-                    </p>
+                    <div className="hero-main-content">
+                        <span className="hero-kicker">Temporary Traffic Management</span>
+                        <h1 className="hero-title">
+                            <span className="hero-title-main">TTM</span>
+                            <br />
+                    <span className="hero-title-accent">Labour Solutions</span>
+                        </h1>
+                        <p className="hero-subtitle">
+                            Supplying qualified operatives for temporary traffic management, live-site delivery,
+                            urgent cover, and nationwide deployment across the UK.
+                        </p>
 
-                    <div className="hero-ctas">
-                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-primary hero-btn-primary">
-                            Book Staff
-                        </a>
-                        <a href="https://sssolutionsltd.co.uk/training/" className="btn btn-secondary hero-btn-secondary">
-                            View Training
-                        </a>
+                        <div className="hero-ctas">
+                            <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-primary hero-btn-primary">
+                                Book Staff
+                            </a>
+                            <a href="https://sssolutionsltd.co.uk/training/" className="btn btn-secondary hero-btn-secondary">
+                                View Training
+                            </a>
+                        </div>
                     </div>
 
-                    <div className="hero-stats-shell">
-                        <div className="hero-stats-card">
-                            <div className="hero-stat">
-                                <strong>{stats.operatives}+</strong>
-                                <span>Operatives</span>
-                            </div>
-                            <div className="hero-stat-divider"></div>
-                            <div className="hero-stat">
-                                <strong>{stats.contractors}+</strong>
-                                <span>Contractors</span>
-                            </div>
-                            <div className="hero-stat-divider"></div>
-                            <div className="hero-stat">
-                                <strong>{stats.years}+</strong>
-                                <span>Years Exp</span>
+                    <div className="hero-lower-zone">
+                        <div className="hero-stats-shell">
+                            <div className="hero-stats-card">
+                                <div className="hero-stat">
+                                    <strong>{stats.operatives}+</strong>
+                                    <span>Operatives</span>
+                                </div>
+                                <div className="hero-stat-divider"></div>
+                                <div className="hero-stat">
+                                    <strong>{stats.contractors}+</strong>
+                                    <span>Contractors</span>
+                                </div>
+                                <div className="hero-stat-divider"></div>
+                                <div className="hero-stat">
+                                    <strong>{stats.years}+</strong>
+                                    <span>Years Exp</span>
+                                </div>
                             </div>
                         </div>
                     </div>

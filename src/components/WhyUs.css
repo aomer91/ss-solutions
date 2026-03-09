@@ -40,15 +40,15 @@
     min-height: 100%;
     padding: var(--space-4);
     border-radius: 32px;
-    border: 1px solid rgba(198, 196, 196, 0.5);
-    background: #f8f8fb;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--bg-charcoal);
     transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .whyus-card:hover {
     transform: translateY(-4px);
     border-color: rgba(240, 80, 35, 0.36);
-    box-shadow: 0 18px 38px rgba(43, 39, 41, 0.08);
+    box-shadow: 0 18px 38px rgba(18, 18, 18, 0.18);
 }
 
 .whyus-image-container {
@@ -56,7 +56,7 @@
     height: 240px;
     margin-bottom: var(--space-4);
     overflow: hidden;
-    background: #ffffff;
+    background: rgba(255, 255, 255, 0.04);
 }
 
 .whyus-image-container img {
@@ -142,7 +142,7 @@
     font-weight: 700;
     line-height: 1.05;
     letter-spacing: -0.03em;
-    color: #2b2729;
+    color: #ffffff;
 }
 
 .whyus-desc {
@@ -150,7 +150,7 @@
     font-family: var(--font-body);
     font-size: 15px;
     line-height: 1.7;
-    color: #555553;
+    color: rgba(255, 255, 255, 0.78);
 }
 
 .whyus-btn {

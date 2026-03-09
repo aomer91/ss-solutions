@@ -122,24 +122,27 @@
 .services-products {
     display: grid;
     gap: var(--space-3);
-    background: #ffffff;
+    background: var(--bg-charcoal);
     border-radius: 48px;
     padding: var(--space-6) var(--space-10) var(--space-12);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 18px 44px rgba(18, 18, 18, 0.12);
 }
 
 .services-products-head {
     display: grid;
     grid-template-columns: 1fr;
-    gap: var(--space-2);
+    gap: var(--space-3);
     align-items: start;
 }
 
 .services-products-title {
     margin: 0;
-    font-size: var(--heading-subsection);
+    font-size: clamp(32px, 4vw, 44px);
     line-height: 1;
-    color: #2b2729;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #ffffff;
 }
 
 .services-products-copy {
@@ -147,7 +150,7 @@
     margin: 0;
     font-size: 16px;
     line-height: 1.7;
-    color: #706d6b;
+    color: rgba(255, 255, 255, 0.82);
 }
 
 .services-grid {
@@ -164,14 +167,14 @@
     min-height: 440px;
     border-radius: 32px;
     overflow: hidden;
-    background: #1a1a1a;
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    background: var(--bg-charcoal);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
     transition: transform 0.35s cubic-bezier(0.2, 0, 0.2, 1), box-shadow 0.35s ease;
 }
 
 .service-card:hover {
     transform: translateY(-4px);
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 16px 32px rgba(0, 0, 0, 0.12);
+    box-shadow: inset 0 0 0 1px rgba(240, 80, 35, 0.35), 0 16px 32px rgba(0, 0, 0, 0.18);
 }
 
 .service-card-image {
@@ -199,10 +202,11 @@
     position: absolute;
     inset: 0;
     border-radius: inherit;
+    pointer-events: none;
     background: linear-gradient(to bottom,
-            rgba(8, 8, 8, 0.36) 0%,
-            rgba(10, 10, 10, 0.68) 48%,
-            rgba(12, 12, 12, 0.92) 100%);
+            rgba(18, 18, 18, 0.28) 0%,
+            rgba(27, 27, 27, 0.7) 48%,
+            rgba(27, 27, 27, 0.94) 100%);
     z-index: 1;
 }
 
@@ -243,7 +247,7 @@
     margin-bottom: 18px;
     font-size: 14px;
     line-height: 1.55;
-    color: rgba(255, 255, 255, 0.76);
+    color: #ffffff;
     max-width: 32ch;
 }
 
@@ -260,7 +264,7 @@
     padding-left: 20px;
     font-size: 13px;
     line-height: 1.5;
-    color: rgba(255, 255, 255, 0.86);
+    color: #ffffff;
 }
 
 .service-list li::before {
@@ -283,8 +287,8 @@
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     color: #ffffff;
     transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
     box-shadow: none;

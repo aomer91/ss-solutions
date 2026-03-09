@@ -1,7 +1,6 @@
 import React from 'react';
 import './WhyUs.css';
 import siteDeploymentImg from '../assets/whyus/site-deployment.jpg';
-import liveSiteVisibilityImg from '../assets/whyus/live-site-visibility.jpg';
 import trainingAcademyImg from '../assets/whyus/training-academy.jpg';
 import complianceTestingImg from '../assets/whyus/compliance-testing.jpg';
 
@@ -27,19 +26,8 @@ export default function WhyUs() {
                             <img src={siteDeploymentImg} alt="Temporary traffic management setup on a city street" />
                         </div>
                         <div className="whyus-content">
-                            <h3 className="whyus-card-title">Intel-Driven Deployment</h3>
-                            <p className="whyus-desc">We go beyond simple staffing. By deeply understanding your project's unique technical needs, we ensure the perfect individual is placed for maximum operational efficiency.</p>
-                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
-                        </div>
-                    </div>
-
-                    <div className="whyus-card card-project-two">
-                        <div className="whyus-image-container">
-                            <img src={liveSiteVisibilityImg} alt="Traffic management operatives working on a live site" />
-                        </div>
-                        <div className="whyus-content">
-                            <h3 className="whyus-card-title">Live-Site Visibility</h3>
-                            <p className="whyus-desc">Active site oversight, visible communication, and dependable on-the-ground presence keep contractors informed and operations moving safely in real time.</p>
+                            <h3 className="whyus-card-title">Operational Deployment</h3>
+                            <p className="whyus-desc">We match qualified operatives to the site, maintain clear visibility across live works, and keep contractors informed with dependable on-the-ground support.</p>
                             <button className="btn btn-soft btn-sm whyus-btn">See story</button>
                         </div>
                     </div>

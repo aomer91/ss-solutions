@@ -28,8 +28,8 @@
     inset: 0;
     z-index: 1;
     background:
-        linear-gradient(90deg, rgba(12, 12, 12, 0.85) 0%, rgba(12, 12, 12, 0.5) 44%, rgba(12, 12, 12, 0.2) 100%),
-        linear-gradient(180deg, rgba(12, 12, 12, 0.3) 0%, rgba(12, 12, 12, 0.4) 100%);
+        linear-gradient(90deg, rgba(27, 27, 27, 0.85) 0%, rgba(27, 27, 27, 0.5) 44%, rgba(27, 27, 27, 0.2) 100%),
+        linear-gradient(180deg, rgba(27, 27, 27, 0.3) 0%, rgba(27, 27, 27, 0.4) 100%);
 }
 
 .hero-content {
@@ -47,6 +47,21 @@
     display: flex;
     flex-direction: column;
     text-align: center;
+}
+
+.hero-main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1 1 auto;
+}
+
+.hero-lower-zone {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding-top: 32px;
 }
 
 .hero-kicker {
@@ -128,8 +143,7 @@
 .hero-stats-shell {
     display: flex;
     justify-content: center;
-    margin-top: auto;
-    padding-top: 40px;
+    width: 100%;
 }
 
 .hero-stats-card {
@@ -213,6 +227,16 @@
 
     .hero-text-block {
         max-width: 100%;
+    }
+
+    .hero-main-content {
+        flex: 0 0 auto;
+    }
+
+    .hero-lower-zone {
+        flex: 0 0 auto;
+        display: block;
+        padding-top: 0;
     }
 
     .hero-title {

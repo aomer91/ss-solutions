@@ -1,54 +1,45 @@
 import React from 'react';
 import './Process.css';
 
-export default function Process() {
+const Process = () => {
     const steps = [
         {
-            id: '01',
-            title: 'Tell Us What You Need',
-            desc: 'Share your site, programme, shift pattern, and qualification requirements for planned works or urgent cover.'
+            number: "1",
+            title: "Tell Us What You Need",
+            description: "Share your site, programme, and qualification requirements for planned works or urgent cover."
         },
         {
-            id: '02',
-            title: 'We Match the Right Operatives',
-            desc: 'We identify qualified traffic management operatives suited to the live-site conditions, scope, and pace of your job.'
+            number: "2",
+            title: "We Match the Right Operatives",
+            description: "We identify qualified TTM operatives suited to the live-site conditions, scope, and pace of your job."
         },
         {
-            id: '03',
-            title: 'We Deploy Fast',
-            desc: 'Operatives are briefed, scheduled, and deployed quickly so your site stays moving with minimal disruption.'
-        },
-        {
-            id: '04',
-            title: 'We Keep You Covered',
-            desc: 'Ongoing communication, training support, and compliance standards help maintain safe, reliable site delivery.'
+            number: "3",
+            title: "We Deploy Fast",
+            description: "Operatives are briefed, scheduled, and deployed quickly so your site stays moving with minimal disruption."
         }
     ];
 
     return (
-        <section id="process" className="section process-section">
+        <section className="process-section section" id="how-it-works">
             <div className="container">
                 <div className="process-header">
                     <span className="eyebrow">HOW IT WORKS</span>
-                    <h2 className="section-heading">From Request to Deployment</h2>
+                    <h2 className="section-heading">How We Support Your Site</h2>
                     <p className="section-subtitle">
                         A straightforward supply process built for live sites, urgent cover, and dependable temporary traffic management support.
                     </p>
                 </div>
 
-                <div className="process-timeline">
-                    <div className="timeline-trail"></div>
-
-                    <div className="timeline-steps">
-                        {steps.map((step) => (
-                            <div key={step.id} className="timeline-node">
-                                <div className="node-marker">
-                                    <span>{step.id}</span>
+                <div className="process-block">
+                    <div className="process-grid">
+                        {steps.map((step, index) => (
+                            <div key={index} className="process-step">
+                                <div className="process-card-header">
+                                    <span className="process-number">{step.number}</span>
                                 </div>
-                                <div className="node-content">
-                                    <h3 className="node-title">{step.title}</h3>
-                                    <p className="node-desc">{step.desc}</p>
-                                </div>
+                                <h3 className="process-step-title">{step.title}</h3>
+                                <p className="process-step-desc">{step.description}</p>
                             </div>
                         ))}
                     </div>
@@ -56,4 +47,6 @@ export default function Process() {
             </div>
         </section>
     );
-}
+};
+
+export default Process;

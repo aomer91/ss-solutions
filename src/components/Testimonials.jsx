@@ -72,6 +72,10 @@ export default function Testimonials() {
                             <span className="stat-val">90 mins</span>
                             <span className="stat-label">Avg. Response Time</span>
                         </div>
+                        <div className="stat-item">
+                            <span className="stat-val">UK Wide</span>
+                            <span className="stat-label">Coverage</span>
+                        </div>
                     </div>
                 </div>
             </div>

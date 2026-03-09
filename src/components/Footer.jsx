@@ -1,6 +1,6 @@
 import React from 'react';
 import './Footer.css';
-import logo from '../assets/brand/logo.png';
+import logo from '../assets/brand/logo-with-bg.png';
 
 export default function Footer() {
     const currentYear = new Date().getFullYear();
