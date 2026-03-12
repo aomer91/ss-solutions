@@ -8,11 +8,16 @@ export default function CTA() {
         <section className="cta-block">
             <div className="container cta-flex">
                 <div className="cta-text-content">
-                    <span className="cta-eyebrow">IMMEDIATE RESPONSE</span>
-                    <h2 className="cta-h2">Ready to book staff for your project?</h2>
-                    <p className="cta-p">Connect with our operations team for qualified operatives and 24/7 nationwide support.</p>
+                    <span className="cta-eyebrow">Book Labour Or Event Support</span>
+                    <h2 className="cta-h2">Need qualified TM labour for a site, scheme, or event?</h2>
+                    <p className="cta-p">Speak to SS Solutions about labour-only traffic management support, urgent cover, or event management staffing across the UK.</p>
+                    <div className="cta-proof">
+                        <span>24/7 coverage</span>
+                        <span>Qualified operatives</span>
+                        <span>Event support</span>
+                    </div>
                     <div className="cta-action">
-                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-light btn-lg">Book Staff Today</a>
+                        <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-light btn-lg">Book Staff</a>
                     </div>
                 </div>
                 <div className="cta-visual">

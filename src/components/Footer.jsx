@@ -9,18 +9,20 @@ export default function Footer() {
         <footer className="footer-site">
             <div className="container">
                 <div className="footer-grid">
-
-                    {/* Brand Column */}
                     <div className="footer-brand">
-                        <img src={logo} alt="SS Solutions Logo" className="footer-logo" />
+                        <span className="footer-kicker">SS Solutions Ltd</span>
+                        <div className="footer-logo-frame" style={{ '--footer-logo': `url(${logo})` }} aria-label="SS Solutions Logo" />
                         <p>
-                            UK leaders in professional staffing and temporary traffic management solutions. Built on a foundation of safety and operational excellence.
+                            Temporary traffic management labour, training, and compliance support shaped for live sites that need dependable delivery.
                         </p>
+                        <div className="footer-badges">
+                            <span>Nationwide Coverage</span>
+                            <span>24/7 Response</span>
+                        </div>
                     </div>
 
-                    {/* Contact Column */}
                     <div className="footer-contact">
-                        <h4>Contact Info</h4>
+                        <h4>Direct Contact</h4>
                         <ul>
                             <li>
                                 <span className="contact-label">Email:</span>
@@ -33,7 +35,6 @@ export default function Footer() {
                         </ul>
                     </div>
 
-                    {/* Office HQ Column */}
                     <div className="footer-hq">
                         <h4>Office HQ</h4>
                         <ul>
@@ -48,7 +49,7 @@ export default function Footer() {
 
                 <div className="footer-bottom">
                     <p className="copyright">
-                        © {currentYear} SS Solutions LTD. All rights reserved. Made in the UK 🇬🇧
+                        © {currentYear} SS Solutions Ltd. All rights reserved.
                     </p>
                     <div className="social-links">
                         <a href="https://www.facebook.com/p/SSSolutions-Ltd-100078017234191/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">

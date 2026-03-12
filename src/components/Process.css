@@ -1,5 +1,5 @@
 .process-section {
-    background: #ebebeb;
+    background: linear-gradient(180deg, #f0ebe4 0%, #ece8e1 100%);
 }
 
 .process-header {
@@ -11,54 +11,70 @@
     margin-bottom: var(--space-2);
     font-size: var(--heading-subsection);
     line-height: 1;
-    color: #2b2729;
+    color: #201d1b;
 }
 
 .process-header .section-subtitle {
     max-width: 56ch;
     margin-bottom: 0;
-    color: #555553;
+    color: #5b544e;
     opacity: 1;
 }
 
 .process-block {
-    padding: var(--space-5);
-    border-radius: 32px;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    background: var(--bg-charcoal);
-    box-shadow: 0 16px 32px rgba(18, 18, 18, 0.1);
+    position: relative;
+    padding: 28px;
+    border-radius: 40px;
+    border: 1px solid rgba(28, 24, 22, 0.08);
+    background: rgba(255, 255, 255, 0.72);
+    box-shadow: 0 22px 50px rgba(17, 17, 17, 0.08);
+    overflow: hidden;
+}
+
+.process-block::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at top left, rgba(245, 90, 36, 0.12), transparent 28%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.24), transparent);
+    pointer-events: none;
 }
 
 .process-grid {
+    position: relative;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0;
+    gap: 18px;
 }
 
 .process-step {
     min-height: 100%;
-    padding: var(--space-4);
-    text-align: center;
+    padding: 28px;
+    text-align: left;
+    border-radius: 28px;
+    background: rgba(17, 17, 17, 0.96);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
 }
 
 .process-step:not(:last-child) {
-    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    border-right: none;
 }
 
 .process-card-header {
     display: flex;
-    justify-content: center;
-    margin-bottom: var(--space-2);
+    justify-content: flex-start;
+    margin-bottom: var(--space-3);
 }
 
 .process-number {
     display: inline-block;
     font-family: var(--font-heading);
-    font-size: clamp(56px, 6vw, 88px);
+    font-size: clamp(44px, 5vw, 72px);
     font-weight: 800;
     line-height: 0.9;
     letter-spacing: -0.05em;
-    color: rgba(240, 80, 35, 0.5);
+    color: rgba(245, 90, 36, 0.68);
 }
 
 .process-step-title {
@@ -86,12 +102,11 @@
     }
 
     .process-step {
-        padding: var(--space-4) 0;
+        padding: 24px;
     }
 
     .process-step:not(:last-child) {
-        border-right: none;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        border-bottom: none;
     }
 
     .process-step-desc {

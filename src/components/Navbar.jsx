@@ -12,6 +12,10 @@ export default function Navbar() {
       <div className={`navbar-inner container ${menuOpen ? 'is-open' : ''}`}>
         <a href="/" className="navbar-logo">
           <img src={logo} alt="SS Solutions" />
+          <span className="navbar-brand-copy">
+            <strong>SS Solutions</strong>
+            <span>Traffic Management Labour</span>
+          </span>
         </a>
 
         <div className="navbar-links">
@@ -29,7 +33,7 @@ export default function Navbar() {
         </a>
 
         <button
-          className="mobile-toggle"
+          className={`mobile-toggle ${menuOpen ? 'is-open' : ''}`}
           aria-label="Toggle menu"
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen((open) => !open)}

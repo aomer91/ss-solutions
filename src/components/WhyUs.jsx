@@ -5,54 +5,64 @@ import trainingAcademyImg from '../assets/whyus/training-academy.jpg';
 import complianceTestingImg from '../assets/whyus/compliance-testing.jpg';
 
 export default function WhyUs() {
+    const stories = [
+        {
+            image: siteDeploymentImg,
+            alt: 'Temporary traffic management setup on a city street',
+            title: 'Vetted, Qualified, Site-Ready',
+            description: 'We supply traffic management operatives who are checked, briefed, and ready to step into live works, planned schemes, and reactive cover.',
+            href: 'https://sssolutionsltd.co.uk/book-staff/',
+            label: 'Labour'
+        },
+        {
+            image: trainingAcademyImg,
+            alt: 'Training room prepared for professional learning',
+            title: 'Events And Live-Site Cover',
+            description: 'From roadworks and streetworks to public events, we match the right TM labour to the environment, pace, and operational demands of the job.',
+            href: 'https://sssolutionsltd.co.uk/book-staff/',
+            label: 'Events'
+        },
+        {
+            image: complianceTestingImg,
+            alt: 'Laboratory handling test samples for compliance screening',
+            title: 'Compliance Built Into Every Booking',
+            description: 'Safety standards matter. We support workforce compliance with D&A testing and a labour supply process built around reliable deployment.',
+            href: 'https://sssolutionsltd.co.uk/drug-alcohol-testing/',
+            label: 'Compliance'
+        }
+    ];
+
     return (
         <section id="whyus" className="section bg-white">
             <div className="container">
                 <div className="whyus-header-flex">
                     <div className="whyus-header-left">
                         <span className="eyebrow">WHY CHOOSE US</span>
-                        <h2 className="section-heading">Uncompromising Standards</h2>
+                        <h2 className="section-heading">Why Contractors And Event Teams Use SS Solutions</h2>
                     </div>
                     <div className="whyus-header-right">
                         <p className="section-subtitle">
-                            We don't just provide staff. We provide peace of mind through rigorous training, proactive management, and an unyielding commitment to safety.
+                            Clear communication, dependable labour, and a workforce built for live environments where timing, safety, and reliability matter.
                         </p>
                     </div>
                 </div>
 
                 <div className="whyus-grid">
-                    <div className="whyus-card card-project-one">
-                        <div className="whyus-image-container">
-                            <img src={siteDeploymentImg} alt="Temporary traffic management setup on a city street" />
-                        </div>
-                        <div className="whyus-content">
-                            <h3 className="whyus-card-title">Operational Deployment</h3>
-                            <p className="whyus-desc">We match qualified operatives to the site, maintain clear visibility across live works, and keep contractors informed with dependable on-the-ground support.</p>
-                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
-                        </div>
-                    </div>
-
-                    <div className="whyus-card card-project-four">
-                        <div className="whyus-image-container">
-                            <img src={trainingAcademyImg} alt="Training room prepared for professional learning" />
-                        </div>
-                        <div className="whyus-content">
-                            <h3 className="whyus-card-title">The SS Solutions Academy</h3>
-                            <p className="whyus-desc">Rooted in deep industry knowledge, our internal academy provides sector-leading training that sets the benchmark for safety and professional excellence.</p>
-                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
-                        </div>
-                    </div>
-
-                    <div className="whyus-card card-project-five">
-                        <div className="whyus-image-container">
-                            <img src={complianceTestingImg} alt="Laboratory handling test samples for compliance screening" />
-                        </div>
-                        <div className="whyus-content">
-                            <h3 className="whyus-card-title">Gold-Standard Compliance</h3>
-                            <p className="whyus-desc">We maintain a world-class, zero-compromise approach to safety with rigorous, regular drug and alcohol testing schedules across our entire workforce.</p>
-                            <button className="btn btn-soft btn-sm whyus-btn">See story</button>
-                        </div>
-                    </div>
+                    {stories.map((story, index) => (
+                        <article key={story.title} className={`whyus-card card-project-${index + 1}`}>
+                            <div className="whyus-image-container">
+                                <img src={story.image} alt={story.alt} />
+                            </div>
+                            <div className="whyus-content">
+                                <span className="whyus-tag">{story.label}</span>
+                                <h3 className="whyus-card-title">{story.title}</h3>
+                                <p className="whyus-desc">{story.description}</p>
+                                <a href={story.href} className="whyus-link">
+                                    Learn more
+                                </a>
+                            </div>
+                        </article>
+                    ))}
                 </div>
             </div>
         </section>

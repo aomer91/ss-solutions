@@ -4,28 +4,22 @@ import './Testimonials.css';
 export default function Testimonials() {
     const reviews = [
         {
-            name: 'John Smith',
-            role: 'Project Manager',
-            company: 'Chevron Traffic Management',
-            text: 'SS Solutions provided qualified staff at short notice and kept the site moving without compromising standards. <mark>Their operatives integrated quickly and worked professionally.</mark>'
+            name: 'Project Delivery Team',
+            role: 'Traffic Management',
+            company: 'Major Contractor',
+            text: 'SS Solutions provided qualified labour at short notice and kept the site moving without compromising standards.'
         },
         {
-            name: 'Sarah Williams',
-            role: 'Safety Officer',
-            company: 'Kier',
-            text: 'Professional, compliant, and reliable. <mark>Exactly what we needed for a live operational environment</mark> where safety is non-negotiable.'
+            name: 'Regional Operations Lead',
+            role: 'Events And Delivery',
+            company: 'Event Partner',
+            text: 'Professional, reliable, and easy to work with. Exactly what we needed for an event environment where timing and public safety were critical.'
         },
         {
-            name: 'Operations Lead',
-            role: 'Regional Contractor',
-            company: 'Infrastructure Partner',
-            text: '<mark>Fast response, qualified people</mark>, and clear communication throughout the deployment of our smart motorway scheme.'
-        },
-        {
-            name: 'Project Director',
-            role: 'Site Lead',
-            company: 'National Grid',
-            text: 'A dependable partner for TTM labour. <mark>The quality of personnel is consistently high</mark> even on emergency call-outs.'
+            name: 'Site Lead',
+            role: 'Live Works',
+            company: 'Regional Contractor',
+            text: 'Fast response, qualified people, and clear communication throughout the deployment of our scheme and reactive cover.'
         }
     ];
 
@@ -33,20 +27,29 @@ export default function Testimonials() {
         <section className="section testimonials-section">
             <div className="container">
                 <div className="testimonials-header">
-                    <h2 className="world-class-heading">
-                        <span className="heading-block">WORLD-CLASS</span>
-                        <span className="heading-main">CLIENT FEEDBACK</span>
-                    </h2>
+                    <span className="eyebrow">Trusted To Deliver</span>
+                    <h2 className="world-class-heading">Trusted for labour that turns up ready to work.</h2>
                     <p className="section-subtitle">
-                        Don't just take our word for it. Our teams get consistent praise for safety and reliability.
+                        From contractors to event teams, clients value fast response, reliable communication, and operatives who fit the job first time.
                     </p>
                 </div>
 
-                <div className="testimonials-marquee">
-                    <div className="marquee-track">
-                        {[...reviews, ...reviews].map((rev, index) => (
-                            <article key={index} className="testimonial-card-v2">
-                                <p className="t-text-v2" dangerouslySetInnerHTML={{ __html: rev.text }}></p>
+                <div className="testimonials-layout">
+                    <article className="testimonial-feature">
+                        <span className="testimonial-feature-tag">Client feedback</span>
+                        <p className="testimonial-feature-text">
+                            “Their operatives integrated quickly, communicated well on site, and kept standards high under pressure.”
+                        </p>
+                        <div className="testimonial-feature-meta">
+                            <strong>Project Delivery Team</strong>
+                            <span>Traffic Management Contractor</span>
+                        </div>
+                    </article>
+
+                    <div className="testimonial-grid">
+                        {reviews.map((rev) => (
+                            <article key={rev.name} className="testimonial-card-v2">
+                                <p className="t-text-v2">{rev.text}</p>
                                 <div className="t-footer-v2">
                                     <div className="t-avatar">
                                         {rev.name.charAt(0)}
@@ -56,7 +59,6 @@ export default function Testimonials() {
                                         <span className="t-details-v2">{rev.role}, {rev.company}</span>
                                     </div>
                                 </div>
-                                <div className="t-stars">★★★★★</div>
                             </article>
                         ))}
                     </div>
@@ -70,11 +72,11 @@ export default function Testimonials() {
                         </div>
                         <div className="stat-item">
                             <span className="stat-val">90 mins</span>
-                            <span className="stat-label">Avg. Response Time</span>
+                            <span className="stat-label">Average Response</span>
                         </div>
                         <div className="stat-item">
                             <span className="stat-val">UK Wide</span>
-                            <span className="stat-label">Coverage</span>
+                            <span className="stat-label">Nationwide Cover</span>
                         </div>
                     </div>
                 </div>

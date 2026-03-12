@@ -5,18 +5,18 @@ const Process = () => {
     const steps = [
         {
             number: "1",
-            title: "Tell Us What You Need",
-            description: "Share your site, programme, and qualification requirements for planned works or urgent cover."
+            title: "Tell Us The Site, Shift And Ticket Level",
+            description: "Share the location, dates, shift pattern, and TM requirements so we know exactly what labour support you need."
         },
         {
             number: "2",
             title: "We Match the Right Operatives",
-            description: "We identify qualified TTM operatives suited to the live-site conditions, scope, and pace of your job."
+            description: "We identify suitable operatives for your site, event, or scheme based on qualifications, availability, and operational fit."
         },
         {
             number: "3",
-            title: "We Deploy Fast",
-            description: "Operatives are briefed, scheduled, and deployed quickly so your site stays moving with minimal disruption."
+            title: "We Confirm And Deploy Fast",
+            description: "Once confirmed, labour is scheduled and deployed quickly so your programme keeps moving with minimal disruption."
         }
     ];
 
@@ -25,9 +25,9 @@ const Process = () => {
             <div className="container">
                 <div className="process-header">
                     <span className="eyebrow">HOW IT WORKS</span>
-                    <h2 className="section-heading">How We Support Your Site</h2>
+                    <h2 className="section-heading">How We Supply Traffic Management Labour</h2>
                     <p className="section-subtitle">
-                        A straightforward supply process built for live sites, urgent cover, and dependable temporary traffic management support.
+                        A clear labour-supply process for planned works, urgent cover, and event traffic management support.
                     </p>
                 </div>
 

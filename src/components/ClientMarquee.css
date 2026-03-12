@@ -1,43 +1,33 @@
 .marquee-container {
-    padding: var(--space-2) 0;
-    background: var(--color-accent);
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 18px 0 20px;
+    background: linear-gradient(180deg, #101013 0%, #151518 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     overflow: hidden;
 }
 
-.marquee-label-wrap {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: var(--space-1);
-}
-
 .marquee-label {
-    text-align: center;
-    font-family: var(--font-heading);
-    font-size: 0.76rem;
+    margin-bottom: 14px;
+    font-size: 11px;
     font-weight: 700;
-    color: #ffffff;
+    color: rgba(255, 255, 255, 0.56);
     text-transform: uppercase;
     letter-spacing: 0.14em;
-    white-space: nowrap;
+    text-align: center;
 }
 
 .marquee-wrapper {
-    display: flex;
     position: relative;
     width: 100%;
-    min-height: 64px;
+    overflow: hidden;
 }
 
-/* Gradients matching navy background */
 .marquee-wrapper::before,
 .marquee-wrapper::after {
     content: '';
     position: absolute;
     top: 0;
-    width: 250px;
+    width: 120px;
     height: 100%;
     z-index: 2;
     pointer-events: none;
@@ -45,74 +35,63 @@
 
 .marquee-wrapper::before {
     left: 0;
-    background: linear-gradient(to right, var(--color-accent), rgba(240, 80, 35, 0));
+    background: linear-gradient(to right, #131316 0%, rgba(19, 19, 22, 0) 100%);
 }
 
 .marquee-wrapper::after {
     right: 0;
-    background: linear-gradient(to left, var(--color-accent), rgba(240, 80, 35, 0));
+    background: linear-gradient(to left, #131316 0%, rgba(19, 19, 22, 0) 100%);
 }
 
 .marquee-content {
     display: flex;
-    gap: var(--space-3);
-    animation: scroll 36s linear infinite;
-    white-space: nowrap;
     align-items: center;
+    width: max-content;
+    will-change: transform;
+    animation: marquee-scroll 30s linear infinite;
 }
 
-.marquee-wrapper:hover .marquee-content {
-    animation-play-state: paused;
+.marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    flex-shrink: 0;
+    padding-right: 48px;
 }
 
 .client-item {
-    width: 192px;
-    height: 64px;
-    padding: var(--space-1) var(--space-2);
+    min-width: 148px;
+    min-height: 56px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid transparent;
-    border-radius: 14px;
+    padding: 0;
     background: transparent;
-    transition: transform 0.25s ease;
+    transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 .client-item img {
     max-width: 100%;
-    max-height: 38px;
+    max-height: 30px;
     width: auto;
     height: auto;
     object-fit: contain;
-    filter: none;
-    opacity: 1;
-    transition: opacity 0.25s ease;
-}
-
-.client-name {
-    display: none;
-    font-family: var(--font-heading);
-    font-size: 0.82rem;
-    font-weight: 700;
-    line-height: 1.2;
-    text-align: center;
-    color: #ffffff;
-    white-space: normal;
+    filter: grayscale(1) brightness(1.04);
+    opacity: 0.78;
+    transition: opacity 0.25s ease, filter 0.25s ease;
 }
 
 .client-item:hover {
     transform: translateY(-1px);
+    opacity: 1;
 }
 
 .client-item:hover img {
     opacity: 1;
+    filter: grayscale(0.2) brightness(1.08);
 }
 
-.client-item-fallback .client-name {
-    display: block;
-}
-
-@keyframes scroll {
+@keyframes marquee-scroll {
     0% {
         transform: translateX(0);
     }
@@ -124,37 +103,30 @@
 
 @media (max-width: 768px) {
     .marquee-container {
-        padding: var(--space-2) 0;
-    }
-
-    .marquee-label-wrap {
-        margin-bottom: var(--space-1);
-    }
-
-    .marquee-label {
-        font-size: 0.64rem;
-        letter-spacing: 0.12em;
+        padding: 16px 0 18px;
     }
 
     .marquee-content {
-        gap: var(--space-2);
-        animation-duration: 24s;
+        animation-duration: 26s;
+    }
+
+    .marquee-track {
+        gap: 28px;
+        padding-right: 28px;
     }
 
     .client-item {
-        width: 160px;
-        height: 52px;
-        padding: var(--space-1);
-        border-radius: 12px;
+        min-width: 120px;
+        min-height: 48px;
     }
 
     .client-item img {
-        max-height: 28px;
+        max-height: 24px;
     }
 
     .marquee-wrapper::before,
     .marquee-wrapper::after {
-        width: 84px;
+        width: 56px;
     }
 }
 

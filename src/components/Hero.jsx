@@ -67,23 +67,23 @@ export default function Hero() {
             <div className="container hero-content">
                 <div className="hero-text-block">
                     <div className="hero-main-content">
-                        <span className="hero-kicker">Temporary Traffic Management</span>
+                        <span className="hero-kicker">Traffic Management Labour Supply</span>
                         <h1 className="hero-title">
-                            <span className="hero-title-main">TTM</span>
+                            <span className="hero-title-main">Qualified</span>
                             <br />
-                    <span className="hero-title-accent">Labour Solutions</span>
+                    <span className="hero-title-accent">TM Labour</span>
                         </h1>
                         <p className="hero-subtitle">
-                            Supplying qualified operatives for temporary traffic management, live-site delivery,
-                            urgent cover, and nationwide deployment across the UK.
+                            Supplying vetted traffic management operatives for live sites, urgent cover,
+                            planned works, and event traffic management support across the UK.
                         </p>
 
                         <div className="hero-ctas">
                             <a href="https://sssolutionsltd.co.uk/book-staff/" className="btn btn-primary hero-btn-primary">
                                 Book Staff
                             </a>
-                            <a href="https://sssolutionsltd.co.uk/training/" className="btn btn-secondary hero-btn-secondary">
-                                View Training
+                            <a href="#services" className="btn btn-secondary hero-btn-secondary">
+                                View Services
                             </a>
                         </div>
                     </div>

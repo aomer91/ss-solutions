@@ -16,16 +16,15 @@ export default function Services() {
             <div className="container">
                 <div className="services-intro">
                     <div className="services-copy">
-                        <span className="eyebrow">Operational Support</span>
+                        <span className="eyebrow">Labour And Event Support</span>
                         <h2 className="services-title">
-                            Integrated traffic staffing
+                            Traffic management labour
                             <br />
-                            built for <span className="text-accent">live sites</span>
+                            for <span className="text-accent">sites and events</span>
                         </h2>
                         <p className="services-lead">
-                            From qualified operatives to accredited training and D&amp;A compliance,
-                            SS Solutions supports traffic management teams with dependable staffing and
-                            practical site-ready services.
+                            SS Solutions supplies qualified traffic management operatives for high-speed,
+                            low-speed, streetworks, event traffic management, and fast-response labour cover.
                         </p>
                     </div>
 
@@ -53,8 +52,8 @@ export default function Services() {
                     <div className="services-products-head">
                         <h3 className="services-products-title">Core Services</h3>
                         <p className="services-products-copy">
-                            Practical support for contractors who need qualified people, compliant teams,
-                            and fast operational response.
+                            Clear service lines for contractors, principal contractors, event organisers,
+                            and teams that need dependable TM labour without the guesswork.
                         </p>
                     </div>
 
@@ -67,15 +66,15 @@ export default function Services() {
                                         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                                     </svg>
                                 </ServiceIcon>
-                                <h4 className="service-title">Traffic Staffing</h4>
+                                <h4 className="service-title">Labour Only Supply</h4>
                                 <p className="service-copy">
-                                    Qualified Lantra and Streetworks operatives for planned works, rapid response,
-                                    and nationwide deployment.
+                                    Qualified TM operatives supplied for planned works, urgent cover,
+                                    day shifts, night shifts, and nationwide deployment.
                                 </p>
                                 <ul className="service-list">
-                                    <li>12A/B/C/D qualified teams</li>
-                                    <li>Urgent cover when schedules shift</li>
-                                    <li>Reliable support across the UK</li>
+                                    <li>12A/B, 12C and 12D labour support</li>
+                                    <li>From single operatives to full gangs</li>
+                                    <li>Fast cover when programmes change</li>
                                 </ul>
                                 <a href="https://sssolutionsltd.co.uk/book-staff/" className="service-card-btn" aria-label="Book Staff">
                                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -95,17 +94,17 @@ export default function Services() {
                                         <path d="M6 12v5c3 3 9 3 12 0v-5" />
                                     </svg>
                                 </ServiceIcon>
-                                <h4 className="service-title">Accredited Training</h4>
+                                <h4 className="service-title">Event Management</h4>
                                 <p className="service-copy">
-                                    Industry-recognised training that keeps your workforce compliant, site-ready,
-                                    and easier to deploy with confidence.
+                                    Traffic management labour for events that need safe setup, controlled access,
+                                    crowd movement support, and dependable on-the-day coverage.
                                 </p>
                                 <ul className="service-list">
-                                    <li>Recognised qualifications</li>
-                                    <li>Compliance-focused delivery</li>
-                                    <li>Built around operational needs</li>
+                                    <li>Sporting, civic and public events</li>
+                                    <li>Reliable labour for event traffic plans</li>
+                                    <li>Support for pre-event and live-event delivery</li>
                                 </ul>
-                                <a href="https://sssolutionsltd.co.uk/training/" className="service-card-btn" aria-label="View Training">
+                                <a href="https://sssolutionsltd.co.uk/book-staff/" className="service-card-btn" aria-label="Book Event Support">
                                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                                         <line x1="5" y1="12" x2="19" y2="12" />
                                         <polyline points="12 5 19 12 12 19" />
@@ -126,17 +125,17 @@ export default function Services() {
                                         <path d="M13 16h5" />
                                     </svg>
                                 </ServiceIcon>
-                                <h4 className="service-title">D&amp;A Testing</h4>
+                                <h4 className="service-title">Compliance Support</h4>
                                 <p className="service-copy">
-                                    Professional, discreet testing to support safe sites, maintain standards,
-                                    and protect contractor confidence.
+                                    Workforce checks and compliance-focused support that help contractors deploy
+                                    people with confidence on live operational sites.
                                 </p>
                                 <ul className="service-list">
-                                    <li>Discreet on-site testing</li>
-                                    <li>Safety-first compliance support</li>
-                                    <li>Suitable for live operational teams</li>
+                                    <li>D&amp;A testing support</li>
+                                    <li>Vetted, site-ready operatives</li>
+                                    <li>Safety-led workforce standards</li>
                                 </ul>
-                                <a href="https://sssolutionsltd.co.uk/drug-alcohol-testing/" className="service-card-btn" aria-label="Learn More">
+                                <a href="https://sssolutionsltd.co.uk/drug-alcohol-testing/" className="service-card-btn" aria-label="View Compliance Support">
                                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                                         <line x1="5" y1="12" x2="19" y2="12" />
                                         <polyline points="12 5 19 12 12 19" />

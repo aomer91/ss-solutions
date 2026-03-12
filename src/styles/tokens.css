@@ -1,21 +1,19 @@
 :root {
-    /* Brand Colors */
-    --color-primary: #1B1B1B;
-    /* Dark Neutral (Rebranded from Navy) */
-    --color-accent: #F05023;
-    /* Strong Orange/Red from decent.png */
-    --color-accent-subtle: #FFB400;
-    /* Gold/yellow for accents */
+    --color-primary: #111111;
+    --color-accent: #f55a24;
+    --color-accent-subtle: #ffb86a;
+    --color-warm-line: rgba(245, 90, 36, 0.18);
+    --color-surface-line: rgba(255, 255, 255, 0.1);
 
-    /* Strictly Defined Background Colors */
-    --bg-navy: #1B1B1B;
-    --bg-charcoal: #1B1B1B;
-    --bg-white: #FFFFFF;
-    --bg-light-grey: #F5F7FA;
+    --bg-navy: #0d0d0f;
+    --bg-charcoal: #151518;
+    --bg-panel: #1d1d21;
+    --bg-white: #f7f4ef;
+    --bg-light-grey: #ece8e1;
+    --bg-soft: #f0ebe4;
 
-    /* Typography */
-    --font-heading: 'Montserrat', sans-serif;
-    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Manrope', sans-serif;
     --heading-section: clamp(32px, 3vw, 44px);
     --heading-subsection: clamp(26px, 3vw, 40px);
     --heading-card: clamp(24px, 2.5vw, 32px);
@@ -32,7 +30,6 @@
     --space-10: 80px;
     --space-12: 96px;
 
-    /* Legacy Design Variables for safety */
     --color-text: #4B5563;
     --color-muted: #6B7280;
     --orange: #F6511D;
